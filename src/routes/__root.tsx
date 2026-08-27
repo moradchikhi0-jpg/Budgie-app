@@ -37,29 +37,42 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "HappySeeds" },
+      { title: "بادجي | رفيق طائر الدُرّة" },
       {
         name: "description",
         content:
-          "The future of building is here. HappySeeds uses an agentic layer to bridge the gap between intent and code. High-fidelity UI, zero friction. Grow what you feel today.",
+          "تعرّف على طائر البادجي (الدُرّة) أكثر: ارفع صورة واعرف الطفرة واللون والجنس، مع موسوعة للطفرات ودليل لتحديد الجنس.",
       },
-      { property: "og:title", content: "HappySeeds" },
+      { property: "og:title", content: "بادجي | رفيق طائر الدُرّة" },
       {
         property: "og:description",
         content:
-          "The future of building is here. HappySeeds uses an agentic layer to bridge the gap between intent and code. High-fidelity UI, zero friction. Grow what you feel today.",
+          "رفيقك للتعرف على طائر البادجي: الطفرات والألوان وتحديد الجنس وموسوعة شاملة.",
       },
       {
         name: "keywords",
         content:
-          "HappySeeds, VibeCoding, AI Agents, Software Engineering, SaaS Builder, UI-First Development",
+          "بادجي, درة, طفرات البادجي, تحديد الجنس, بادجي أزرق, لوتينو, ألبينو, budgerigar, budgie",
       },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "HappySeeds" },
-      { property: "og:locale", content: "en_US" },
+      { property: "og:site_name", content: "بادجي" },
+      { property: "og:locale", content: "ar" },
       { name: "twitter:card", content: "summary" },
+      { name: "theme-color", content: "#3f9d54" },
+      { name: "application-name", content: "بادجي" },
+      {
+        name: "apple-mobile-web-app-capable",
+        content: "yes",
+      },
+      {
+        name: "apple-mobile-web-app-status-bar-style",
+        content: "default",
+      },
+      { name: "apple-mobile-web-app-title", content: "بادجي" },
+      { name: "mobile-web-app-capable", content: "yes" },
     ],
     links: [
+      { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",
@@ -68,10 +81,11 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
       },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@400;600;700;800;900&display=swap",
       },
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
   }),
   shellComponent: RootDocument,
@@ -115,7 +129,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
   // Browser extensions decorate <html>/<body> before React hydrates. The
   // suppression is element-local — mismatches inside the app still warn.
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>

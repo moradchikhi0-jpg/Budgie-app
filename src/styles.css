@@ -6,25 +6,34 @@
 
 @layer base {
   :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.141 0.005 285.823);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.141 0.005 285.823);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.141 0.005 285.823);
-    --primary: oklch(0.21 0.006 285.885);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.967 0.001 286.375);
-    --secondary-foreground: oklch(0.21 0.006 285.885);
-    --muted: oklch(0.967 0.001 286.375);
-    --muted-foreground: oklch(0.552 0.016 285.938);
-    --accent: oklch(0.967 0.001 286.375);
-    --accent-foreground: oklch(0.21 0.006 285.885);
+    --cream: oklch(0.972 0.015 92);
+    --ink: oklch(0.25 0.045 152);
+    --leaf-soft: oklch(0.9 0.06 145);
+    --sun: oklch(0.88 0.13 92);
+    --sky: oklch(0.7 0.11 236);
+    --brand: oklch(0.52 0.155 152);
+    --brand-deep: oklch(0.4 0.13 152);
+    --brand-foreground: oklch(0.985 0.02 95);
+
+    --background: oklch(0.972 0.015 92);
+    --foreground: oklch(0.25 0.045 152);
+    --card: oklch(0.99 0.012 95);
+    --card-foreground: oklch(0.25 0.045 152);
+    --popover: oklch(0.99 0.012 95);
+    --popover-foreground: oklch(0.25 0.045 152);
+    --primary: oklch(0.52 0.155 152);
+    --primary-foreground: oklch(0.985 0.02 95);
+    --secondary: oklch(0.9 0.06 145);
+    --secondary-foreground: oklch(0.25 0.045 152);
+    --muted: oklch(0.945 0.02 120);
+    --muted-foreground: oklch(0.47 0.03 152);
+    --accent: oklch(0.88 0.13 92);
+    --accent-foreground: oklch(0.3 0.05 90);
     --destructive: oklch(0.577 0.245 27.325);
-    --destructive-foreground: oklch(0.577 0.245 27.325);
-    --border: oklch(0.92 0.004 286.32);
-    --input: oklch(0.92 0.004 286.32);
-    --ring: oklch(0.871 0.006 286.286);
+    --destructive-foreground: oklch(0.985 0.02 95);
+    --border: oklch(0.9 0.03 130);
+    --input: oklch(0.9 0.03 130);
+    --ring: oklch(0.62 0.12 152);
     --chart-1: oklch(0.646 0.222 41.116);
     --chart-2: oklch(0.6 0.118 184.704);
     --chart-3: oklch(0.398 0.07 227.392);
@@ -78,7 +87,8 @@
 }
 
 @theme inline {
-  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Almarai", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cairo", ui-sans-serif, system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -98,6 +108,14 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-leaf: var(--leaf-soft);
+  --color-sun: var(--sun);
+  --color-sky: var(--sky);
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-foreground: var(--brand-foreground);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
